@@ -1,25 +1,25 @@
 # Internship tracker — live status
 
-_Last check: 2026-11-29 12:05 CET_
+_Last check: 2026-11-29 20:13 CET_
 
 | Firm | Open matching postings |
 |---|---|
 | Baird | — |
 | Harris Williams | — |
 | Houlihan Lokey | **4 open** |
-| Rothschild & Co | ⚠️ source error (13 in a row) |
+| Rothschild & Co | ⚠️ source error (14 in a row) |
 | Jefferies | — |
 | Macquarie | **2 open** |
 | Societe Generale CIB | **1 open** |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | **1 open** |
+| Alantra | — |
 | Mizuho \| Greenhill | **1 open** |
 | Riverside Company | — |
-| PJT Partners | ⚠️ source error (4 in a row) |
-| MCF Corporate Finance | ⚠️ source error (212 in a row) |
+| PJT Partners | ⚠️ source error (5 in a row) |
+| MCF Corporate Finance | ⚠️ source error (213 in a row) |
 | Evercore | **1 open** |
-| Santander CIB | ⚠️ source error (41 in a row) |
+| Santander CIB | ⚠️ source error (42 in a row) |
 | ING Wholesale Banking | **9 open** |
 | RBC Capital Markets | **1 open** |
 | BNP Paribas CIB | **5 open** |
@@ -38,7 +38,6 @@ _Last check: 2026-11-29 12:05 CET_
 - **Macquarie**: [OOCI FFK - 2027 Off-Cycle Internship, Coverage and Solutions, Frankfurt - Active](https://recruitment.macquarie.com/careers/JobDetail/Off-Cycle-Internship-Coverage-and-Solutions-2027/23826)
 - **Societe Generale CIB**: [V.I.E. Communication Officer (m/f/d)](https://careers.societegenerale.com/en/job-offers/vie-communication-officer-m-f-d-26000H1Z-en) — Frankfurt am Main
 - **Stifel**: [Investment Banking Internship - Q1/Q2 2027 (m/f/x) - Global Technology Group (GTG) - Munich](https://jobs.50skills.com/stifel/44053) — We are currently seeking investment banking interns to
-- **Alantra**: [Investment Banking, Q2 2027 M&A Intern (Frankfurt, Germany)](https://alantra.wd3.myworkdayjobs.com/en-US/Alantra/job/Germany---Frankfurt/Investment-Banking--Q2-2027-M-A-Intern--Frankfurt--Germany-_JR486) — Germany - Frankfurt
 - **Mizuho | Greenhill**: [Mizuho | Greenhill – Intern – Frankfurt (Q3 / Q4 2027)](https://mizuho.wd1.myworkdayjobs.com/en-US/mizuhoamericas/job/Germany---Frankfurt/Mizuho---Greenhill---Intern---Frankfurt--Q3---Q4-2027-_R7524) — Germany - Frankfurt
 - **Evercore**: [Q4 2027 Internship Programme Frankfurt](https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3290-Q4-2027-Internship-Programme-Frankfurt/en-GB)
 - **ING Wholesale Banking**: [praktikant transaction advice and control credit risk w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-transaction-advice-and-control-credit-risk-w-m-d/3121/47202475136) — Frankfurt Am Main
