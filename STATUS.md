@@ -1,35 +1,31 @@
 # Internship tracker — live status
 
-_Last check: 2026-11-30 11:33 CET_
+_Last check: 2026-12-01 00:40 CET_
 
 | Firm | Open matching postings |
 |---|---|
 | Baird | — |
 | Harris Williams | — |
-| Houlihan Lokey | **4 open** |
-| Rothschild & Co | ⚠️ source error (16 in a row) |
+| Houlihan Lokey | — |
+| Rothschild & Co | **4 open** |
 | Jefferies | — |
 | Macquarie | **2 open** |
 | Societe Generale CIB | **1 open** |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | ⚠️ source error (3 in a row) |
-| Mizuho \| Greenhill | ⚠️ source error (2 in a row) |
+| Alantra | **1 open** |
+| Mizuho \| Greenhill | ⚠️ source error (3 in a row) |
 | Riverside Company | — |
-| PJT Partners | ⚠️ source error (7 in a row) |
-| MCF Corporate Finance | ⚠️ source error (215 in a row) |
-| Evercore | **1 open** |
-| Santander CIB | ⚠️ source error (44 in a row) |
+| PJT Partners | ⚠️ source error (8 in a row) |
+| MCF Corporate Finance | ⚠️ source error (216 in a row) |
+| Evercore | — |
+| Santander CIB | — |
 | ING Wholesale Banking | **9 open** |
 | RBC Capital Markets | **1 open** |
 | BNP Paribas CIB | **5 open** |
 
 ## Currently open internships
 
-- **Houlihan Lokey**: [Q2 2027 Off-Cycle Internship - Corporate Finance (Technology)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Q2-2027-Off-Cycle-Internship---Corporate-Finance--Technology-_R3541) — Frankfurt, Germany
-- **Houlihan Lokey**: [Off-Cycle Intern - Capital Solutions, Debt Advisory (Q2, 2027)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Off-Cycle-Intern---Capital-Solutions--Debt-Advisory--Q1--2027-_R3443) — Frankfurt, Germany
-- **Houlihan Lokey**: [3 Month Internship -  Financial Restructuring (Q2 2027)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/XMLNAME-3-Month-Internship----Financial-Restructuring--Q2-Q3--2026-_R2889) — Frankfurt, Germany
-- **Houlihan Lokey**: [2027 4-Month Off-Cycle Internship (Munich)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Munich-Germany/XMLNAME-2027-4-Month-Off-Cycle-Internship--February--Munich-_R3459) — Munich, Germany
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt ma and strategic advisory autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-ma-and-strategic-advisory-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management spring internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-spring-internship-2027/)
@@ -38,7 +34,7 @@ _Last check: 2026-11-30 11:33 CET_
 - **Macquarie**: [OOCI FFK - 2027 Off-Cycle Internship, Coverage and Solutions, Frankfurt - Active](https://recruitment.macquarie.com/careers/JobDetail/Off-Cycle-Internship-Coverage-and-Solutions-2027/23826)
 - **Societe Generale CIB**: [V.I.E. Communication Officer (m/f/d)](https://careers.societegenerale.com/en/job-offers/vie-communication-officer-m-f-d-26000H1Z-en) — Frankfurt am Main
 - **Stifel**: [Investment Banking Internship - Q1/Q2 2027 (m/f/x) - Global Technology Group (GTG) - Munich](https://jobs.50skills.com/stifel/44053) — We are currently seeking investment banking interns to
-- **Evercore**: [Q4 2027 Internship Programme Frankfurt](https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3290-Q4-2027-Internship-Programme-Frankfurt/en-GB)
+- **Alantra**: [Investment Banking, Q2 2027 M&A Intern (Frankfurt, Germany)](https://alantra.wd3.myworkdayjobs.com/en-US/Alantra/job/Germany---Frankfurt/Investment-Banking--Q2-2027-M-A-Intern--Frankfurt--Germany-_JR486) — Germany - Frankfurt
 - **ING Wholesale Banking**: [praktikant transaction advice and control credit risk w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-transaction-advice-and-control-credit-risk-w-m-d/3121/47202475136) — Frankfurt Am Main
 - **ING Wholesale Banking**: [praktikant corporate and network sector coverage wholesale banking w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-corporate-and-network-sector-coverage-wholesale-banking-w-m-d/3121/47055129472) — Frankfurt Am Main
 - **ING Wholesale Banking**: [praktikant asset securitisation w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-asset-securitisation-w-m-d/3121/47050049216) — Frankfurt Am Main
@@ -51,9 +47,9 @@ _Last check: 2026-11-30 11:33 CET_
 - **RBC Capital Markets**: [Royal Bank of Canada Global Markets Off Cycle Internship Frankfurt based](https://jobs.rbc.com/ca/en/job/RBCAA0088R0000193199EXTERNALENCA/Royal-Bank-of-Canada-Global-Markets-Off-Cycle-Internship-Frankfurt-based)
 - **BNP Paribas CIB**: [intern all genders in growth capital solutions at bnp paribas corporate institutional banking](https://www.bnpparibas.de/en/jobs/intern-all-genders-in-growth-capital-solutions-at-bnp-paribas-corporate-institutional-banking/)
 - **BNP Paribas CIB**: [intern all genders investment banking ma european advisory group q4 2027](https://www.bnpparibas.de/en/jobs/intern-all-genders-investment-banking-ma-european-advisory-group-q4-2027/)
-- **BNP Paribas CIB**: [praktikum all genders group brand communication germany events](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-group-brand-communication-germany-events/)
 - **BNP Paribas CIB**: [intern private equity all genders](https://www.bnpparibas.de/en/jobs/intern-private-equity-all-genders/)
 - **BNP Paribas CIB**: [praktikum all genders im bereich global markets institutional sales equity derivatives](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-im-bereich-global-markets-institutional-sales-equity-derivatives/)
+- **BNP Paribas CIB**: [praktikum all genders group brand communication germany events](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-group-brand-communication-germany-events/)
 
 ## Alert history (newest first)
 
