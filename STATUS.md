@@ -1,31 +1,35 @@
 # Internship tracker — live status
 
-_Last check: 2026-12-02 12:05 CET_
+_Last check: 2026-12-03 14:19 CET_
 
 | Firm | Open matching postings |
 |---|---|
-| Baird | ⚠️ source error (3 in a row) |
-| Harris Williams | ⚠️ source error (3 in a row) |
-| Houlihan Lokey | ⚠️ source error (3 in a row) |
-| Rothschild & Co | ⚠️ source error (2 in a row) |
+| Baird | — |
+| Harris Williams | — |
+| Houlihan Lokey | **4 open** |
+| Rothschild & Co | ⚠️ source error (3 in a row) |
 | Jefferies | — |
 | Macquarie | **2 open** |
 | Societe Generale CIB | **1 open** |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | ⚠️ source error (2 in a row) |
-| Mizuho \| Greenhill | — |
+| Alantra | ⚠️ source error (3 in a row) |
+| Mizuho \| Greenhill | ⚠️ source error (2 in a row) |
 | Riverside Company | — |
-| PJT Partners | ⚠️ source error (10 in a row) |
-| MCF Corporate Finance | ⚠️ source error (218 in a row) |
+| PJT Partners | — |
+| MCF Corporate Finance | ⚠️ source error (219 in a row) |
 | Evercore | — |
-| Santander CIB | ⚠️ source error (2 in a row) |
+| Santander CIB | ⚠️ source error (3 in a row) |
 | ING Wholesale Banking | **10 open** |
 | RBC Capital Markets | **1 open** |
 | BNP Paribas CIB | **5 open** |
 
 ## Currently open internships
 
+- **Houlihan Lokey**: [Q2 2027 Off-Cycle Internship - Corporate Finance (Technology)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Q2-2027-Off-Cycle-Internship---Corporate-Finance--Technology-_R3541) — Frankfurt, Germany
+- **Houlihan Lokey**: [Off-Cycle Intern - Capital Solutions, Debt Advisory (Q2, 2027)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Off-Cycle-Intern---Capital-Solutions--Debt-Advisory--Q1--2027-_R3443) — Frankfurt, Germany
+- **Houlihan Lokey**: [3 Month Internship -  Financial Restructuring (Q2 2027)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/XMLNAME-3-Month-Internship----Financial-Restructuring--Q2-Q3--2026-_R2889) — Frankfurt, Germany
+- **Houlihan Lokey**: [2027 4-Month Off-Cycle Internship (Munich)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Munich-Germany/XMLNAME-2027-4-Month-Off-Cycle-Internship--February--Munich-_R3459) — Munich, Germany
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt ma and strategic advisory autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-ma-and-strategic-advisory-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management spring internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-spring-internship-2027/)
