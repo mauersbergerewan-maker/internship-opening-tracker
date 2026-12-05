@@ -1,31 +1,34 @@
 # Internship tracker — live status
 
-_Last check: 2026-12-05 08:33 CET_
+_Last check: 2026-12-05 17:34 CET_
 
 | Firm | Open matching postings |
 |---|---|
-| Baird | ⚠️ source error (3 in a row) |
-| Harris Williams | ⚠️ source error (3 in a row) |
-| Houlihan Lokey | — |
-| Rothschild & Co | **4 open** |
+| Baird | — |
+| Harris Williams | — |
+| Houlihan Lokey | **3 open** |
+| Rothschild & Co | ⚠️ source error (2 in a row) |
 | Jefferies | — |
 | Macquarie | **2 open** |
 | Societe Generale CIB | **1 open** |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | ⚠️ source error (7 in a row) |
-| Mizuho \| Greenhill | ⚠️ source error (6 in a row) |
+| Alantra | ⚠️ source error (8 in a row) |
+| Mizuho \| Greenhill | — |
 | Riverside Company | — |
-| PJT Partners | ⚠️ source error (4 in a row) |
-| MCF Corporate Finance | ⚠️ source error (223 in a row) |
+| PJT Partners | ⚠️ source error (5 in a row) |
+| MCF Corporate Finance | ⚠️ source error (224 in a row) |
 | Evercore | — |
-| Santander CIB | ⚠️ source error (7 in a row) |
+| Santander CIB | ⚠️ source error (8 in a row) |
 | ING Wholesale Banking | **9 open** |
-| RBC Capital Markets | **1 open** |
+| RBC Capital Markets | — |
 | BNP Paribas CIB | **4 open** |
 
 ## Currently open internships
 
+- **Houlihan Lokey**: [Off-Cycle Intern - Capital Solutions, Debt Advisory (Q2, 2027)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Off-Cycle-Intern---Capital-Solutions--Debt-Advisory--Q1--2027-_R3443) — Frankfurt, Germany
+- **Houlihan Lokey**: [3 Month Internship -  Financial Restructuring (Q2 2027)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/XMLNAME-3-Month-Internship----Financial-Restructuring--Q2-Q3--2026-_R2889) — Frankfurt, Germany
+- **Houlihan Lokey**: [2027 4-Month Off-Cycle Internship (Munich)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Munich-Germany/XMLNAME-2027-4-Month-Off-Cycle-Internship--February--Munich-_R3459) — Munich, Germany
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt ma and strategic advisory autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-ma-and-strategic-advisory-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management spring internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-spring-internship-2027/)
@@ -43,7 +46,6 @@ _Last check: 2026-12-05 08:33 CET_
 - **ING Wholesale Banking**: [praktikant data governance privacy and ai regulation w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-data-governance-privacy-and-ai-regulation-w-m-d/3121/46616432896) — Frankfurt Am Main
 - **ING Wholesale Banking**: [praktikant produktstrategie wertpapiere w m d in frankfurt nurnberg](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-produktstrategie-wertpapiere-w-m-d-in-frankfurt-nurnberg/3121/32707089920) — Frankfurt Am Main
 - **ING Wholesale Banking**: [praktikant digitale vermogensverwaltung w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-digitale-vermogensverwaltung-w-m-d/3121/38974810176) — Frankfurt Am Main
-- **RBC Capital Markets**: [Royal Bank of Canada Global Markets Off Cycle Internship Frankfurt based](https://jobs.rbc.com/ca/en/job/RBCAA0088R0000193199EXTERNALENCA/Royal-Bank-of-Canada-Global-Markets-Off-Cycle-Internship-Frankfurt-based)
 - **BNP Paribas CIB**: [intern all genders investment banking ma european advisory group q4 2027](https://www.bnpparibas.de/en/jobs/intern-all-genders-investment-banking-ma-european-advisory-group-q4-2027/)
 - **BNP Paribas CIB**: [intern private equity all genders](https://www.bnpparibas.de/en/jobs/intern-private-equity-all-genders/)
 - **BNP Paribas CIB**: [praktikum all genders im bereich global markets institutional sales equity derivatives](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-im-bereich-global-markets-institutional-sales-equity-derivatives/)
