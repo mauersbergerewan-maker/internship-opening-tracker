@@ -1,28 +1,28 @@
 # Internship tracker — live status
 
-_Last check: 2026-12-08 13:41 CET_
+_Last check: 2026-12-09 00:49 CET_
 
 | Firm | Open matching postings |
 |---|---|
-| Baird | ⚠️ source error (8 in a row) |
-| Harris Williams | — |
-| Houlihan Lokey | ⚠️ source error (4 in a row) |
-| Rothschild & Co | ⚠️ source error (4 in a row) |
-| Jefferies | **1 open** |
+| Baird | ⚠️ source error (9 in a row) |
+| Harris Williams | ⚠️ source error (2 in a row) |
+| Houlihan Lokey | ⚠️ source error (5 in a row) |
+| Rothschild & Co | ⚠️ source error (5 in a row) |
+| Jefferies | **2 open** |
 | Macquarie | **2 open** |
 | Societe Generale CIB | **1 open** |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | ⚠️ source error (16 in a row) |
-| Mizuho \| Greenhill | ⚠️ source error (2 in a row) |
+| Alantra | ⚠️ source error (17 in a row) |
+| Mizuho \| Greenhill | ⚠️ source error (3 in a row) |
 | Riverside Company | — |
-| PJT Partners | ⚠️ source error (2 in a row) |
-| MCF Corporate Finance | ⚠️ source error (232 in a row) |
-| Evercore | — |
-| Santander CIB | ⚠️ source error (16 in a row) |
+| PJT Partners | ⚠️ source error (3 in a row) |
+| MCF Corporate Finance | ⚠️ source error (233 in a row) |
+| Evercore | **1 open** |
+| Santander CIB | ⚠️ source error (17 in a row) |
 | ING Wholesale Banking | **9 open** |
 | RBC Capital Markets | — |
-| BNP Paribas CIB | **4 open** |
+| BNP Paribas CIB | **5 open** |
 
 ## Currently open internships
 
@@ -31,10 +31,12 @@ _Last check: 2026-12-08 13:41 CET_
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management spring internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-spring-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt global market solutions ecm summer internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-market-solutions-ecm-summer-internship-2027/)
 - **Jefferies**: [2027 Investment Banking Internship Frankfurt M A Q4](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1832-2027-Investment-Banking-Internship-Frankfurt-M-A-Q4/en-GB)
+- **Jefferies**: [2027 Investment Banking Internship Frankfurt Equity Capital Markets July October Start Dates](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1833-2027-Investment-Banking-Internship-Frankfurt-Equity-Capital-Markets-July-October-Start-Dates/en-GB)
 - **Macquarie**: [OOCI FFK - 2027 Off-Cycle Internship, Coverage and Solutions, Frankfurt - Active](https://recruitment.macquarie.com/careers/JobDetail/Off-Cycle-Internship-Coverage-and-Solutions-2027/23826)
 - **Macquarie**: [OOCI FFK - 2027 Off-Cycle Internship, Coverage and Solutions, Frankfurt - Active](https://recruitment.macquarie.com/careers/JobDetail/Off-Cycle-Internship-Coverage-and-Solutions-2027/23826)
 - **Societe Generale CIB**: [V.I.E. Communication Officer (m/f/d)](https://careers.societegenerale.com/en/job-offers/vie-communication-officer-m-f-d-26000H1Z-en) — Frankfurt am Main
 - **Stifel**: [Investment Banking Internship - Q1/Q2 2027 (m/f/x) - Global Technology Group (GTG) - Munich](https://jobs.50skills.com/stifel/44053) — We are currently seeking investment banking interns to
+- **Evercore**: [Q1 2028 Internship Programme Frankfurt](https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3546-Q1-2028-Internship-Programme-Frankfurt/en-GB)
 - **ING Wholesale Banking**: [praktikant strategy transformation office w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-strategy-transformation-office-w-m-d/3121/47462488640) — Frankfurt Am Main
 - **ING Wholesale Banking**: [intern expertise tax f m x](https://careers.ing.com/en/job/frankfurt-am-main/intern-expertise-tax-f-m-x/3121/39166807296) — Frankfurt Am Main
 - **ING Wholesale Banking**: [praktikant transaction advice and control credit risk w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-transaction-advice-and-control-credit-risk-w-m-d/3121/47202475136) — Frankfurt Am Main
@@ -48,9 +50,12 @@ _Last check: 2026-12-08 13:41 CET_
 - **BNP Paribas CIB**: [praktikum all genders im bereich global markets institutional sales equity derivatives](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-im-bereich-global-markets-institutional-sales-equity-derivatives/)
 - **BNP Paribas CIB**: [praktikum all genders group brand communication germany events](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-group-brand-communication-germany-events/)
 - **BNP Paribas CIB**: [intern all genders investment banking ma european advisory group q4 2027](https://www.bnpparibas.de/en/jobs/intern-all-genders-investment-banking-ma-european-advisory-group-q4-2027/)
+- **BNP Paribas CIB**: [praktikum all genders local custody corporate actions processing](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-local-custody-corporate-actions-processing/)
 
 ## Alert history (newest first)
 
+- 2026-12-09 00:49 — **BNP Paribas CIB**: [praktikum all genders local custody corporate actions processing](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-local-custody-corporate-actions-processing/)
+- 2026-12-09 00:49 — **Evercore**: [Q1 2028 Internship Programme Frankfurt](https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3546-Q1-2028-Internship-Programme-Frankfurt/en-GB)
 - 2026-12-04 09:20 — **ING Wholesale Banking**: [praktikant strategy transformation office w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-strategy-transformation-office-w-m-d/3121/47462488640)
 - 2026-12-02 12:05 — **ING Wholesale Banking**: [intern expertise tax f m x](https://careers.ing.com/en/job/frankfurt-am-main/intern-expertise-tax-f-m-x/3121/39166807296)
 - 2026-11-27 00:16 — **Rothschild & Co**: [germany frankfurt ma and strategic advisory autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-ma-and-strategic-advisory-autumn-internship-2027/)
@@ -79,7 +84,5 @@ _Last check: 2026-12-08 13:41 CET_
 - 2026-10-22 20:40 — **ING Wholesale Banking**: [werkstudent sustainable corporate mobility and fuhrparkmanagement w m d](https://careers.ing.com/en/job/frankfurt-am-main/werkstudent-sustainable-corporate-mobility-and-fuhrparkmanagement-w-m-d/3121/46247740352)
 - 2026-10-22 15:56 — **ING Wholesale Banking**: [praktikant global capital markets w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-global-capital-markets-w-m-d/3121/25999549248)
 - 2026-10-22 00:29 — **Baird**: [Global Investment Banking – 2027 M&A Internship (April - June ), Frankfurt](https://baird.wd1.myworkdayjobs.com/en-US/Careers/job/GER-Frankfurt/Global-Investment-Banking---2027-M-A-Internship--April---June----Frankfurt_R20261190)
-- 2026-10-21 15:57 — **BNP Paribas CIB**: [praktikum all genders operational risk permanent control bei bnp paribas corporate institutional banking](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-operational-risk-permanent-control-bei-bnp-paribas-corporate-institutional-banking/)
-- 2026-10-09 23:05 — **Evercore**: [2027 Real Estate Strategic Advisory RESA Internship Frankfurt](https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-6/xf-f8a78132bd2d/candidate/so/pm/1/pl/2/opp/3421-2027-Real-Estate-Strategic-Advisory-RESA-Internship-Frankfurt/en-GB)
 
 _Checks run at ~07:00 and ~19:00. Edit config.json to add firms or locations._
