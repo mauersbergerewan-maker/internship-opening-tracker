@@ -1,25 +1,25 @@
 # Internship tracker — live status
 
-_Last check: 2026-12-07 13:04 CET_
+_Last check: 2026-12-08 02:52 CET_
 
 | Firm | Open matching postings |
 |---|---|
-| Baird | ⚠️ source error (6 in a row) |
-| Harris Williams | ⚠️ source error (6 in a row) |
-| Houlihan Lokey | ⚠️ source error (2 in a row) |
-| Rothschild & Co | ⚠️ source error (2 in a row) |
-| Jefferies | — |
+| Baird | ⚠️ source error (7 in a row) |
+| Harris Williams | — |
+| Houlihan Lokey | ⚠️ source error (3 in a row) |
+| Rothschild & Co | ⚠️ source error (3 in a row) |
+| Jefferies | **1 open** |
 | Macquarie | **2 open** |
 | Societe Generale CIB | **1 open** |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | ⚠️ source error (14 in a row) |
+| Alantra | ⚠️ source error (15 in a row) |
 | Mizuho \| Greenhill | — |
 | Riverside Company | — |
 | PJT Partners | — |
-| MCF Corporate Finance | ⚠️ source error (230 in a row) |
+| MCF Corporate Finance | ⚠️ source error (231 in a row) |
 | Evercore | — |
-| Santander CIB | ⚠️ source error (14 in a row) |
+| Santander CIB | ⚠️ source error (15 in a row) |
 | ING Wholesale Banking | **9 open** |
 | RBC Capital Markets | — |
 | BNP Paribas CIB | **4 open** |
@@ -30,6 +30,7 @@ _Last check: 2026-12-07 13:04 CET_
 - **Rothschild & Co**: [germany frankfurt ma and strategic advisory autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-ma-and-strategic-advisory-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management spring internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-spring-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt global market solutions ecm summer internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-market-solutions-ecm-summer-internship-2027/)
+- **Jefferies**: [2027 Investment Banking Internship Frankfurt M A Q4](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1832-2027-Investment-Banking-Internship-Frankfurt-M-A-Q4/en-GB)
 - **Macquarie**: [OOCI FFK - 2027 Off-Cycle Internship, Coverage and Solutions, Frankfurt - Active](https://recruitment.macquarie.com/careers/JobDetail/Off-Cycle-Internship-Coverage-and-Solutions-2027/23826)
 - **Macquarie**: [OOCI FFK - 2027 Off-Cycle Internship, Coverage and Solutions, Frankfurt - Active](https://recruitment.macquarie.com/careers/JobDetail/Off-Cycle-Internship-Coverage-and-Solutions-2027/23826)
 - **Societe Generale CIB**: [V.I.E. Communication Officer (m/f/d)](https://careers.societegenerale.com/en/job-offers/vie-communication-officer-m-f-d-26000H1Z-en) — Frankfurt am Main
