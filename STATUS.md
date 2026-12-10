@@ -1,31 +1,37 @@
 # Internship tracker — live status
 
-_Last check: 2026-12-10 00:23 CET_
+_Last check: 2026-12-10 12:25 CET_
 
 | Firm | Open matching postings |
 |---|---|
-| Baird | ⚠️ source error (11 in a row) |
+| Baird | — |
 | Harris Williams | — |
-| Houlihan Lokey | ⚠️ source error (7 in a row) |
-| Rothschild & Co | ⚠️ source error (7 in a row) |
+| Houlihan Lokey | **6 open** |
+| Rothschild & Co | ⚠️ source error (8 in a row) |
 | Jefferies | **2 open** |
 | Macquarie | **2 open** |
 | Societe Generale CIB | **1 open** |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | ⚠️ source error (19 in a row) |
+| Alantra | ⚠️ source error (20 in a row) |
 | Mizuho \| Greenhill | — |
 | Riverside Company | — |
-| PJT Partners | ⚠️ source error (5 in a row) |
-| MCF Corporate Finance | ⚠️ source error (235 in a row) |
+| PJT Partners | ⚠️ source error (6 in a row) |
+| MCF Corporate Finance | ⚠️ source error (236 in a row) |
 | Evercore | **1 open** |
-| Santander CIB | ⚠️ source error (19 in a row) |
+| Santander CIB | ⚠️ source error (20 in a row) |
 | ING Wholesale Banking | **9 open** |
 | RBC Capital Markets | — |
 | BNP Paribas CIB | **5 open** |
 
 ## Currently open internships
 
+- **Houlihan Lokey**: [Q3 2027 Off-Cycle Internship - Corporate Finance (Technology)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--Technology-_R3839) — Frankfurt, Germany
+- **Houlihan Lokey**: [Q3 2027 Off-Cycle Internship - Corporate Finance (IT Services)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--IT-Services-_R3841) — Frankfurt, Germany
+- **Houlihan Lokey**: [Q3 2027 Off-Cycle Internship - Corporate Finance (Industrials)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--Industrials-_R3840) — Frankfurt, Germany
+- **Houlihan Lokey**: [Off-Cycle Intern - Capital Solutions, Debt Advisory (Q2, 2027)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Off-Cycle-Intern---Capital-Solutions--Debt-Advisory--Q1--2027-_R3443) — Frankfurt, Germany
+- **Houlihan Lokey**: [3 Month Internship -  Financial Restructuring (Q2 2027)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/XMLNAME-3-Month-Internship----Financial-Restructuring--Q2-Q3--2026-_R2889) — Frankfurt, Germany
+- **Houlihan Lokey**: [2027 4-Month Off-Cycle Internship (Munich)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Munich-Germany/XMLNAME-2027-4-Month-Off-Cycle-Internship--February--Munich-_R3459) — Munich, Germany
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt ma and strategic advisory autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-ma-and-strategic-advisory-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management spring internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-spring-internship-2027/)
@@ -46,14 +52,18 @@ _Last check: 2026-12-10 00:23 CET_
 - **ING Wholesale Banking**: [praktikant data governance privacy and ai regulation w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-data-governance-privacy-and-ai-regulation-w-m-d/3121/46616432896) — Frankfurt Am Main
 - **ING Wholesale Banking**: [praktikant produktstrategie wertpapiere w m d in frankfurt nurnberg](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-produktstrategie-wertpapiere-w-m-d-in-frankfurt-nurnberg/3121/32707089920) — Frankfurt Am Main
 - **ING Wholesale Banking**: [praktikant digitale vermogensverwaltung w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-digitale-vermogensverwaltung-w-m-d/3121/38974810176) — Frankfurt Am Main
-- **BNP Paribas CIB**: [intern private equity all genders](https://www.bnpparibas.de/en/jobs/intern-private-equity-all-genders/)
 - **BNP Paribas CIB**: [praktikum all genders im bereich global markets institutional sales equity derivatives](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-im-bereich-global-markets-institutional-sales-equity-derivatives/)
 - **BNP Paribas CIB**: [praktikum all genders group brand communication germany events](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-group-brand-communication-germany-events/)
 - **BNP Paribas CIB**: [intern all genders investment banking ma european advisory group q4 2027](https://www.bnpparibas.de/en/jobs/intern-all-genders-investment-banking-ma-european-advisory-group-q4-2027/)
 - **BNP Paribas CIB**: [praktikum all genders local custody corporate actions processing](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-local-custody-corporate-actions-processing/)
+- **BNP Paribas CIB**: [praktikum all genders investment services bei bnp paribas wealth management](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-investment-services-bei-bnp-paribas-wealth-management/)
 
 ## Alert history (newest first)
 
+- 2026-12-10 12:25 — **BNP Paribas CIB**: [praktikum all genders investment services bei bnp paribas wealth management](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-investment-services-bei-bnp-paribas-wealth-management/)
+- 2026-12-10 12:25 — **Houlihan Lokey**: [Q3 2027 Off-Cycle Internship - Corporate Finance (Industrials)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--Industrials-_R3840)
+- 2026-12-10 12:25 — **Houlihan Lokey**: [Q3 2027 Off-Cycle Internship - Corporate Finance (IT Services)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--IT-Services-_R3841)
+- 2026-12-10 12:25 — **Houlihan Lokey**: [Q3 2027 Off-Cycle Internship - Corporate Finance (Technology)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--Technology-_R3839)
 - 2026-12-09 00:49 — **BNP Paribas CIB**: [praktikum all genders local custody corporate actions processing](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-local-custody-corporate-actions-processing/)
 - 2026-12-09 00:49 — **Evercore**: [Q1 2028 Internship Programme Frankfurt](https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3546-Q1-2028-Internship-Programme-Frankfurt/en-GB)
 - 2026-12-04 09:20 — **ING Wholesale Banking**: [praktikant strategy transformation office w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-strategy-transformation-office-w-m-d/3121/47462488640)
@@ -80,9 +90,5 @@ _Last check: 2026-12-10 00:23 CET_
 - 2026-10-23 20:30 — **ING Wholesale Banking**: [praktikant payroll m w d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-payroll-m-w-d/3121/46286546624)
 - 2026-10-23 20:30 — **Houlihan Lokey**: [6 Month Off-Cycle Intern, Real Estate Capital Solutions, Q1 Munich](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Munich-Germany/XMLNAME-6-Month-Off-Cycle-Intern--Real-Estate-Capital-Solutions--Q1-Munich_R3561)
 - 2026-10-23 15:37 — **BNP Paribas CIB**: [intern all genders banks and brokers outsourcing at bnp paribas corporate institutional banking](https://www.bnpparibas.de/en/jobs/intern-all-genders-banks-and-brokers-outsourcing-at-bnp-paribas-corporate-institutional-banking/)
-- 2026-10-22 20:40 — **ING Wholesale Banking**: [praktikant client coverage financial institutions w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-client-coverage-financial-institutions-w-m-d/3121/22620209280)
-- 2026-10-22 20:40 — **ING Wholesale Banking**: [werkstudent sustainable corporate mobility and fuhrparkmanagement w m d](https://careers.ing.com/en/job/frankfurt-am-main/werkstudent-sustainable-corporate-mobility-and-fuhrparkmanagement-w-m-d/3121/46247740352)
-- 2026-10-22 15:56 — **ING Wholesale Banking**: [praktikant global capital markets w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-global-capital-markets-w-m-d/3121/25999549248)
-- 2026-10-22 00:29 — **Baird**: [Global Investment Banking – 2027 M&A Internship (April - June ), Frankfurt](https://baird.wd1.myworkdayjobs.com/en-US/Careers/job/GER-Frankfurt/Global-Investment-Banking---2027-M-A-Internship--April---June----Frankfurt_R20261190)
 
 _Checks run at ~07:00 and ~19:00. Edit config.json to add firms or locations._
