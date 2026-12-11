@@ -1,28 +1,28 @@
 # Internship tracker — live status
 
-_Last check: 2026-12-10 12:25 CET_
+_Last check: 2026-12-11 05:43 CET_
 
 | Firm | Open matching postings |
 |---|---|
 | Baird | — |
 | Harris Williams | — |
 | Houlihan Lokey | **6 open** |
-| Rothschild & Co | ⚠️ source error (8 in a row) |
+| Rothschild & Co | ⚠️ source error (9 in a row) |
 | Jefferies | **2 open** |
 | Macquarie | **2 open** |
-| Societe Generale CIB | **1 open** |
+| Societe Generale CIB | — |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | ⚠️ source error (20 in a row) |
+| Alantra | ⚠️ source error (21 in a row) |
 | Mizuho \| Greenhill | — |
 | Riverside Company | — |
-| PJT Partners | ⚠️ source error (6 in a row) |
-| MCF Corporate Finance | ⚠️ source error (236 in a row) |
+| PJT Partners | ⚠️ source error (7 in a row) |
+| MCF Corporate Finance | ⚠️ source error (237 in a row) |
 | Evercore | **1 open** |
-| Santander CIB | ⚠️ source error (20 in a row) |
+| Santander CIB | ⚠️ source error (21 in a row) |
 | ING Wholesale Banking | **9 open** |
 | RBC Capital Markets | — |
-| BNP Paribas CIB | **5 open** |
+| BNP Paribas CIB | **6 open** |
 
 ## Currently open internships
 
@@ -40,7 +40,6 @@ _Last check: 2026-12-10 12:25 CET_
 - **Jefferies**: [2027 Investment Banking Internship Frankfurt Equity Capital Markets July October Start Dates](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1833-2027-Investment-Banking-Internship-Frankfurt-Equity-Capital-Markets-July-October-Start-Dates/en-GB)
 - **Macquarie**: [OOCI FFK - 2027 Off-Cycle Internship, Coverage and Solutions, Frankfurt - Active](https://recruitment.macquarie.com/careers/JobDetail/Off-Cycle-Internship-Coverage-and-Solutions-2027/23826)
 - **Macquarie**: [OOCI FFK - 2027 Off-Cycle Internship, Coverage and Solutions, Frankfurt - Active](https://recruitment.macquarie.com/careers/JobDetail/Off-Cycle-Internship-Coverage-and-Solutions-2027/23826)
-- **Societe Generale CIB**: [V.I.E. Communication Officer (m/f/d)](https://careers.societegenerale.com/en/job-offers/vie-communication-officer-m-f-d-26000H1Z-en) — Frankfurt am Main
 - **Stifel**: [Investment Banking Internship - Q1/Q2 2027 (m/f/x) - Global Technology Group (GTG) - Munich](https://jobs.50skills.com/stifel/44053) — We are currently seeking investment banking interns to
 - **Evercore**: [Q1 2028 Internship Programme Frankfurt](https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3546-Q1-2028-Internship-Programme-Frankfurt/en-GB)
 - **ING Wholesale Banking**: [praktikant strategy transformation office w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-strategy-transformation-office-w-m-d/3121/47462488640) — Frankfurt Am Main
@@ -57,9 +56,11 @@ _Last check: 2026-12-10 12:25 CET_
 - **BNP Paribas CIB**: [intern all genders investment banking ma european advisory group q4 2027](https://www.bnpparibas.de/en/jobs/intern-all-genders-investment-banking-ma-european-advisory-group-q4-2027/)
 - **BNP Paribas CIB**: [praktikum all genders local custody corporate actions processing](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-local-custody-corporate-actions-processing/)
 - **BNP Paribas CIB**: [praktikum all genders investment services bei bnp paribas wealth management](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-investment-services-bei-bnp-paribas-wealth-management/)
+- **BNP Paribas CIB**: [praktikum all genders people and organizational development](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-people-and-organizational-development/)
 
 ## Alert history (newest first)
 
+- 2026-12-11 05:43 — **BNP Paribas CIB**: [praktikum all genders people and organizational development](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-people-and-organizational-development/)
 - 2026-12-10 12:25 — **BNP Paribas CIB**: [praktikum all genders investment services bei bnp paribas wealth management](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-investment-services-bei-bnp-paribas-wealth-management/)
 - 2026-12-10 12:25 — **Houlihan Lokey**: [Q3 2027 Off-Cycle Internship - Corporate Finance (Industrials)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--Industrials-_R3840)
 - 2026-12-10 12:25 — **Houlihan Lokey**: [Q3 2027 Off-Cycle Internship - Corporate Finance (IT Services)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--IT-Services-_R3841)
@@ -89,6 +90,5 @@ _Last check: 2026-12-10 12:25 CET_
 - 2026-10-27 14:23 — **BNP Paribas CIB**: [praktikum all genders corporate coverage bei corporate institutional banking bc hannover](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-corporate-coverage-bei-corporate-institutional-banking-bc-hannover/)
 - 2026-10-23 20:30 — **ING Wholesale Banking**: [praktikant payroll m w d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-payroll-m-w-d/3121/46286546624)
 - 2026-10-23 20:30 — **Houlihan Lokey**: [6 Month Off-Cycle Intern, Real Estate Capital Solutions, Q1 Munich](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Munich-Germany/XMLNAME-6-Month-Off-Cycle-Intern--Real-Estate-Capital-Solutions--Q1-Munich_R3561)
-- 2026-10-23 15:37 — **BNP Paribas CIB**: [intern all genders banks and brokers outsourcing at bnp paribas corporate institutional banking](https://www.bnpparibas.de/en/jobs/intern-all-genders-banks-and-brokers-outsourcing-at-bnp-paribas-corporate-institutional-banking/)
 
 _Checks run at ~07:00 and ~19:00. Edit config.json to add firms or locations._
