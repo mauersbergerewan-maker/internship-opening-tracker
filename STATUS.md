@@ -1,28 +1,28 @@
 # Internship tracker — live status
 
-_Last check: 2026-12-18 20:52 CET_
+_Last check: 2026-12-19 00:16 CET_
 
 | Firm | Open matching postings |
 |---|---|
-| Baird | ⚠️ source error (2 in a row) |
-| Harris Williams | ⚠️ source error (2 in a row) |
-| Houlihan Lokey | ⚠️ source error (5 in a row) |
-| Rothschild & Co | ⚠️ source error (2 in a row) |
+| Baird | ⚠️ source error (3 in a row) |
+| Harris Williams | — |
+| Houlihan Lokey | ⚠️ source error (6 in a row) |
+| Rothschild & Co | ⚠️ source error (3 in a row) |
 | Jefferies | **2 open** |
 | Macquarie | — |
 | Societe Generale CIB | — |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | ⚠️ source error (2 in a row) |
-| Mizuho \| Greenhill | ⚠️ source error (12 in a row) |
+| Alantra | ⚠️ source error (3 in a row) |
+| Mizuho \| Greenhill | ⚠️ source error (13 in a row) |
 | Riverside Company | **1 open** |
-| PJT Partners | ⚠️ source error (12 in a row) |
-| MCF Corporate Finance | ⚠️ source error (255 in a row) |
+| PJT Partners | ⚠️ source error (13 in a row) |
+| MCF Corporate Finance | ⚠️ source error (256 in a row) |
 | Evercore | **1 open** |
-| Santander CIB | ⚠️ source error (39 in a row) |
+| Santander CIB | ⚠️ source error (40 in a row) |
 | ING Wholesale Banking | **9 open** |
 | RBC Capital Markets | — |
-| BNP Paribas CIB | **6 open** |
+| BNP Paribas CIB | **5 open** |
 
 ## Currently open internships
 
@@ -44,7 +44,6 @@ _Last check: 2026-12-18 20:52 CET_
 - **ING Wholesale Banking**: [praktikant data governance privacy and ai regulation w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-data-governance-privacy-and-ai-regulation-w-m-d/3121/46616432896) — Frankfurt Am Main
 - **ING Wholesale Banking**: [praktikant produktstrategie wertpapiere w m d in frankfurt nurnberg](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-produktstrategie-wertpapiere-w-m-d-in-frankfurt-nurnberg/3121/32707089920) — Frankfurt Am Main
 - **ING Wholesale Banking**: [praktikant digitale vermogensverwaltung w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-digitale-vermogensverwaltung-w-m-d/3121/38974810176) — Frankfurt Am Main
-- **BNP Paribas CIB**: [praktikum all genders im bereich global markets institutional sales equity derivatives](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-im-bereich-global-markets-institutional-sales-equity-derivatives/)
 - **BNP Paribas CIB**: [intern all genders investment banking ma european advisory group q4 2027](https://www.bnpparibas.de/en/jobs/intern-all-genders-investment-banking-ma-european-advisory-group-q4-2027/)
 - **BNP Paribas CIB**: [praktikum all genders local custody corporate actions processing](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-local-custody-corporate-actions-processing/)
 - **BNP Paribas CIB**: [praktikum all genders investment services bei bnp paribas wealth management](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-investment-services-bei-bnp-paribas-wealth-management/)
