@@ -1,25 +1,25 @@
 # Internship tracker — live status
 
-_Last check: 2026-12-19 19:40 CET_
+_Last check: 2026-12-19 22:46 CET_
 
 | Firm | Open matching postings |
 |---|---|
-| Baird | — |
-| Harris Williams | — |
-| Houlihan Lokey | — |
-| Rothschild & Co | ⚠️ source error (7 in a row) |
+| Baird | ⚠️ source error (2 in a row) |
+| Harris Williams | ⚠️ source error (2 in a row) |
+| Houlihan Lokey | ⚠️ source error (2 in a row) |
+| Rothschild & Co | ⚠️ source error (8 in a row) |
 | Jefferies | **2 open** |
 | Macquarie | — |
 | Societe Generale CIB | — |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | **1 open** |
-| Mizuho \| Greenhill | — |
+| Alantra | — |
+| Mizuho \| Greenhill | ⚠️ source error (2 in a row) |
 | Riverside Company | **1 open** |
-| PJT Partners | — |
-| MCF Corporate Finance | ⚠️ source error (260 in a row) |
+| PJT Partners | ⚠️ source error (2 in a row) |
+| MCF Corporate Finance | ⚠️ source error (261 in a row) |
 | Evercore | **1 open** |
-| Santander CIB | ⚠️ source error (44 in a row) |
+| Santander CIB | ⚠️ source error (45 in a row) |
 | ING Wholesale Banking | **9 open** |
 | RBC Capital Markets | — |
 | BNP Paribas CIB | **5 open** |
@@ -33,7 +33,6 @@ _Last check: 2026-12-19 19:40 CET_
 - **Jefferies**: [2027 Investment Banking Internship Frankfurt M A Q4](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1832-2027-Investment-Banking-Internship-Frankfurt-M-A-Q4/en-GB)
 - **Jefferies**: [2027 Investment Banking Internship Frankfurt Equity Capital Markets July October Start Dates](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1833-2027-Investment-Banking-Internship-Frankfurt-Equity-Capital-Markets-July-October-Start-Dates/en-GB)
 - **Stifel**: [Investment Banking Internship - Q1/Q2 2027 (m/f/x) - Global Technology Group (GTG) - Munich](https://jobs.50skills.com/stifel/44053) — We are currently seeking investment banking interns to
-- **Alantra**: [Investment Banking, Q2 2027 M&A Intern (Frankfurt, Germany)](https://alantra.wd3.myworkdayjobs.com/en-US/Alantra/job/Germany---Frankfurt/Investment-Banking--Q2-2027-M-A-Intern--Frankfurt--Germany-_JR486) — Germany - Frankfurt
 - **Riverside Company**: [2027 Private Equity Intern (July), Riverside Europe](https://job-boards.greenhouse.io/theriversidecompany/jobs/8985746002) — Brussels, Belgium
 - **Evercore**: [Q1 2028 Internship Programme Frankfurt](https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3546-Q1-2028-Internship-Programme-Frankfurt/en-GB)
 - **ING Wholesale Banking**: [praktikant strategy transformation office w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-strategy-transformation-office-w-m-d/3121/47462488640) — Frankfurt Am Main
