@@ -1,26 +1,26 @@
 # Internship tracker — live status
 
-_Last check: 2026-12-21 10:40 CET_
+_Last check: 2026-12-21 20:34 CET_
 
 | Firm | Open matching postings |
 |---|---|
-| Baird | ⚠️ source error (10 in a row) |
-| Harris Williams | ⚠️ source error (10 in a row) |
-| Houlihan Lokey | ⚠️ source error (5 in a row) |
-| Rothschild & Co | ⚠️ source error (4 in a row) |
+| Baird | ⚠️ source error (11 in a row) |
+| Harris Williams | ⚠️ source error (11 in a row) |
+| Houlihan Lokey | ⚠️ source error (6 in a row) |
+| Rothschild & Co | ⚠️ source error (5 in a row) |
 | Jefferies | **2 open** |
 | Macquarie | — |
 | Societe Generale CIB | — |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | ⚠️ source error (9 in a row) |
-| Mizuho \| Greenhill | ⚠️ source error (5 in a row) |
+| Alantra | ⚠️ source error (10 in a row) |
+| Mizuho \| Greenhill | ⚠️ source error (6 in a row) |
 | Riverside Company | **1 open** |
-| PJT Partners | ⚠️ source error (5 in a row) |
-| MCF Corporate Finance | ⚠️ source error (269 in a row) |
+| PJT Partners | ⚠️ source error (6 in a row) |
+| MCF Corporate Finance | ⚠️ source error (270 in a row) |
 | Evercore | **1 open** |
-| Santander CIB | ⚠️ source error (53 in a row) |
-| ING Wholesale Banking | **9 open** |
+| Santander CIB | ⚠️ source error (54 in a row) |
+| ING Wholesale Banking | **10 open** |
 | RBC Capital Markets | — |
 | BNP Paribas CIB | **5 open** |
 
@@ -35,6 +35,7 @@ _Last check: 2026-12-21 10:40 CET_
 - **Stifel**: [Investment Banking Internship - Q1/Q2 2027 (m/f/x) - Global Technology Group (GTG) - Munich](https://jobs.50skills.com/stifel/44053) — We are currently seeking investment banking interns to
 - **Riverside Company**: [2027 Private Equity Intern (July), Riverside Europe](https://job-boards.greenhouse.io/theriversidecompany/jobs/8985746002) — Brussels, Belgium
 - **Evercore**: [Q1 2028 Internship Programme Frankfurt](https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3546-Q1-2028-Internship-Programme-Frankfurt/en-GB)
+- **ING Wholesale Banking**: [praktikant transaction service sales wholesale banking w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-transaction-service-sales-wholesale-banking-w-m-d/3121/43201372352) — Frankfurt Am Main
 - **ING Wholesale Banking**: [praktikant strategy transformation office w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-strategy-transformation-office-w-m-d/3121/47462488640) — Frankfurt Am Main
 - **ING Wholesale Banking**: [intern expertise tax f m x](https://careers.ing.com/en/job/frankfurt-am-main/intern-expertise-tax-f-m-x/3121/39166807296) — Frankfurt Am Main
 - **ING Wholesale Banking**: [praktikant transaction advice and control credit risk w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-transaction-advice-and-control-credit-risk-w-m-d/3121/47202475136) — Frankfurt Am Main
