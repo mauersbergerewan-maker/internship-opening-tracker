@@ -1,28 +1,28 @@
 # Internship tracker — live status
 
-_Last check: 2026-12-22 09:08 CET_
+_Last check: 2026-12-22 16:51 CET_
 
 | Firm | Open matching postings |
 |---|---|
-| Baird | ⚠️ source error (13 in a row) |
-| Harris Williams | ⚠️ source error (13 in a row) |
-| Houlihan Lokey | ⚠️ source error (8 in a row) |
-| Rothschild & Co | **4 open** |
+| Baird | ⚠️ source error (14 in a row) |
+| Harris Williams | ⚠️ source error (14 in a row) |
+| Houlihan Lokey | ⚠️ source error (9 in a row) |
+| Rothschild & Co | ⚠️ source error (2 in a row) |
 | Jefferies | **2 open** |
 | Macquarie | — |
 | Societe Generale CIB | — |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | ⚠️ source error (12 in a row) |
-| Mizuho \| Greenhill | ⚠️ source error (8 in a row) |
+| Alantra | ⚠️ source error (13 in a row) |
+| Mizuho \| Greenhill | ⚠️ source error (9 in a row) |
 | Riverside Company | **1 open** |
-| PJT Partners | ⚠️ source error (8 in a row) |
-| MCF Corporate Finance | ⚠️ source error (272 in a row) |
+| PJT Partners | ⚠️ source error (9 in a row) |
+| MCF Corporate Finance | ⚠️ source error (273 in a row) |
 | Evercore | **1 open** |
-| Santander CIB | ⚠️ source error (56 in a row) |
+| Santander CIB | ⚠️ source error (57 in a row) |
 | ING Wholesale Banking | **10 open** |
 | RBC Capital Markets | — |
-| BNP Paribas CIB | **5 open** |
+| BNP Paribas CIB | **6 open** |
 
 ## Currently open internships
 
@@ -50,9 +50,11 @@ _Last check: 2026-12-22 09:08 CET_
 - **BNP Paribas CIB**: [praktikum all genders investment services bei bnp paribas wealth management](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-investment-services-bei-bnp-paribas-wealth-management/)
 - **BNP Paribas CIB**: [praktikum all genders people and organizational development](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-people-and-organizational-development/)
 - **BNP Paribas CIB**: [praktikum all genders im bereich real estate capital markets bei bnp paribas corporate institutional banking](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-im-bereich-real-estate-capital-markets-bei-bnp-paribas-corporate-institutional-banking/)
+- **BNP Paribas CIB**: [intern all genders in debt markets loan capital markets](https://www.bnpparibas.de/en/jobs/intern-all-genders-in-debt-markets-loan-capital-markets/)
 
 ## Alert history (newest first)
 
+- 2026-12-22 16:51 — **BNP Paribas CIB**: [intern all genders in debt markets loan capital markets](https://www.bnpparibas.de/en/jobs/intern-all-genders-in-debt-markets-loan-capital-markets/)
 - 2026-12-15 05:07 — **BNP Paribas CIB**: [praktikum all genders im bereich real estate capital markets bei bnp paribas corporate institutional banking](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-im-bereich-real-estate-capital-markets-bei-bnp-paribas-corporate-institutional-banking/)
 - 2026-12-15 05:07 — **Riverside Company**: [2027 Private Equity Intern (July), Riverside Europe](https://job-boards.greenhouse.io/theriversidecompany/jobs/8985746002)
 - 2026-12-11 05:43 — **BNP Paribas CIB**: [praktikum all genders people and organizational development](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-people-and-organizational-development/)
@@ -82,6 +84,5 @@ _Last check: 2026-12-22 09:08 CET_
 - 2026-11-03 23:37 — **Mizuho | Greenhill**: [Mizuho | Greenhill – Intern – Frankfurt (Q3 / Q4 2027)](https://mizuho.wd1.myworkdayjobs.com/en-US/mizuhoamericas/job/Germany---Frankfurt/Mizuho---Greenhill---Intern---Frankfurt--Q3---Q4-2027-_R7524)
 - 2026-11-02 21:19 — **BNP Paribas CIB**: [intern private equity all genders](https://www.bnpparibas.de/en/jobs/intern-private-equity-all-genders/)
 - 2026-11-02 00:05 — **Baird**: [2027 Global Investment Banking – M&A Internship (April - July ), Frankfurt](https://baird.wd1.myworkdayjobs.com/en-US/Careers/job/GER-Frankfurt/Global-Investment-Banking---M-A-Internship--April---July----Frankfurt_R2026999)
-- 2026-10-27 14:23 — **BNP Paribas CIB**: [praktikum all genders corporate coverage bei corporate institutional banking bc hannover](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-corporate-coverage-bei-corporate-institutional-banking-bc-hannover/)
 
 _Checks run at ~07:00 and ~19:00. Edit config.json to add firms or locations._
