@@ -1,35 +1,31 @@
 # Internship tracker — live status
 
-_Last check: 2026-12-26 01:18 CET_
+_Last check: 2026-12-26 14:29 CET_
 
 | Firm | Open matching postings |
 |---|---|
-| Baird | — |
+| Baird | ⚠️ source error (2 in a row) |
 | Harris Williams | — |
-| Houlihan Lokey | **4 open** |
+| Houlihan Lokey | — |
 | Rothschild & Co | **4 open** |
 | Jefferies | **2 open** |
 | Macquarie | — |
 | Societe Generale CIB | — |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | — |
-| Mizuho \| Greenhill | ⚠️ source error (23 in a row) |
+| Alantra | ⚠️ source error (2 in a row) |
+| Mizuho \| Greenhill | ⚠️ source error (24 in a row) |
 | Riverside Company | **1 open** |
-| PJT Partners | ⚠️ source error (23 in a row) |
-| MCF Corporate Finance | ⚠️ source error (287 in a row) |
+| PJT Partners | ⚠️ source error (24 in a row) |
+| MCF Corporate Finance | ⚠️ source error (288 in a row) |
 | Evercore | **1 open** |
-| Santander CIB | ⚠️ source error (71 in a row) |
+| Santander CIB | ⚠️ source error (72 in a row) |
 | ING Wholesale Banking | **9 open** |
 | RBC Capital Markets | — |
 | BNP Paribas CIB | **6 open** |
 
 ## Currently open internships
 
-- **Houlihan Lokey**: [Q3 2027 Off-Cycle Internship - Corporate Finance (Technology)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--Technology-_R3839) — Frankfurt, Germany
-- **Houlihan Lokey**: [Q3 2027 Off-Cycle Internship - Corporate Finance (IT Services)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--IT-Services-_R3841) — Frankfurt, Germany
-- **Houlihan Lokey**: [Q3 2027 Off-Cycle Internship - Corporate Finance (Industrials)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--Industrials-_R3840) — Frankfurt, Germany
-- **Houlihan Lokey**: [3 Month Internship -  Financial Restructuring (Q2 2027)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/XMLNAME-3-Month-Internship----Financial-Restructuring--Q2-Q3--2026-_R2889) — Frankfurt, Germany
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt ma and strategic advisory autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-ma-and-strategic-advisory-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management spring internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-spring-internship-2027/)
