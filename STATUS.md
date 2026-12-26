@@ -1,25 +1,25 @@
 # Internship tracker — live status
 
-_Last check: 2026-12-26 14:29 CET_
+_Last check: 2026-12-26 19:21 CET_
 
 | Firm | Open matching postings |
 |---|---|
-| Baird | ⚠️ source error (2 in a row) |
+| Baird | ⚠️ source error (3 in a row) |
 | Harris Williams | — |
-| Houlihan Lokey | — |
-| Rothschild & Co | **4 open** |
+| Houlihan Lokey | ⚠️ source error (2 in a row) |
+| Rothschild & Co | ⚠️ source error (2 in a row) |
 | Jefferies | **2 open** |
 | Macquarie | — |
 | Societe Generale CIB | — |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | ⚠️ source error (2 in a row) |
-| Mizuho \| Greenhill | ⚠️ source error (24 in a row) |
+| Alantra | ⚠️ source error (3 in a row) |
+| Mizuho \| Greenhill | ⚠️ source error (25 in a row) |
 | Riverside Company | **1 open** |
-| PJT Partners | ⚠️ source error (24 in a row) |
-| MCF Corporate Finance | ⚠️ source error (288 in a row) |
+| PJT Partners | ⚠️ source error (25 in a row) |
+| MCF Corporate Finance | ⚠️ source error (289 in a row) |
 | Evercore | **1 open** |
-| Santander CIB | ⚠️ source error (72 in a row) |
+| Santander CIB | ⚠️ source error (73 in a row) |
 | ING Wholesale Banking | **9 open** |
 | RBC Capital Markets | — |
 | BNP Paribas CIB | **6 open** |
