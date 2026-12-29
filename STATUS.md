@@ -1,6 +1,6 @@
 # Internship tracker — live status
 
-_Last check: 2026-12-29 04:59 CET_
+_Last check: 2026-12-29 13:22 CET_
 
 | Firm | Open matching postings |
 |---|---|
@@ -13,13 +13,13 @@ _Last check: 2026-12-29 04:59 CET_
 | Societe Generale CIB | — |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | ⚠️ source error (3 in a row) |
-| Mizuho \| Greenhill | ⚠️ source error (35 in a row) |
+| Alantra | ⚠️ source error (4 in a row) |
+| Mizuho \| Greenhill | ⚠️ source error (36 in a row) |
 | Riverside Company | **1 open** |
-| PJT Partners | ⚠️ source error (35 in a row) |
-| MCF Corporate Finance | ⚠️ source error (299 in a row) |
+| PJT Partners | ⚠️ source error (36 in a row) |
+| MCF Corporate Finance | ⚠️ source error (300 in a row) |
 | Evercore | **1 open** |
-| Santander CIB | ⚠️ source error (83 in a row) |
+| Santander CIB | ⚠️ source error (84 in a row) |
 | ING Wholesale Banking | **9 open** |
 | RBC Capital Markets | — |
 | BNP Paribas CIB | **6 open** |
