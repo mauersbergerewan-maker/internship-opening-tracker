@@ -1,31 +1,32 @@
 # Internship tracker — live status
 
-_Last check: 2026-12-30 09:36 CET_
+_Last check: 2026-12-30 17:30 CET_
 
 | Firm | Open matching postings |
 |---|---|
-| Baird | ⚠️ source error (4 in a row) |
-| Harris Williams | ⚠️ source error (3 in a row) |
-| Houlihan Lokey | ⚠️ source error (3 in a row) |
-| Rothschild & Co | ⚠️ source error (2 in a row) |
+| Baird | — |
+| Harris Williams | — |
+| Houlihan Lokey | **1 open** |
+| Rothschild & Co | ⚠️ source error (3 in a row) |
 | Jefferies | **2 open** |
 | Macquarie | — |
 | Societe Generale CIB | — |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | ⚠️ source error (7 in a row) |
-| Mizuho \| Greenhill | ⚠️ source error (39 in a row) |
+| Alantra | ⚠️ source error (8 in a row) |
+| Mizuho \| Greenhill | — |
 | Riverside Company | **1 open** |
-| PJT Partners | ⚠️ source error (39 in a row) |
-| MCF Corporate Finance | ⚠️ source error (303 in a row) |
+| PJT Partners | ⚠️ source error (40 in a row) |
+| MCF Corporate Finance | ⚠️ source error (304 in a row) |
 | Evercore | **1 open** |
-| Santander CIB | ⚠️ source error (87 in a row) |
+| Santander CIB | ⚠️ source error (88 in a row) |
 | ING Wholesale Banking | **9 open** |
 | RBC Capital Markets | — |
-| BNP Paribas CIB | **6 open** |
+| BNP Paribas CIB | **7 open** |
 
 ## Currently open internships
 
+- **Houlihan Lokey**: [3 Month Internship -  Financial Restructuring (Q2 2027)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/XMLNAME-3-Month-Internship----Financial-Restructuring--Q2-Q3--2026-_R2889) — Frankfurt, Germany
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt ma and strategic advisory autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-ma-and-strategic-advisory-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management spring internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-spring-internship-2027/)
@@ -50,9 +51,11 @@ _Last check: 2026-12-30 09:36 CET_
 - **BNP Paribas CIB**: [praktikum all genders people and organizational development](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-people-and-organizational-development/)
 - **BNP Paribas CIB**: [praktikum all genders im bereich real estate capital markets bei bnp paribas corporate institutional banking](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-im-bereich-real-estate-capital-markets-bei-bnp-paribas-corporate-institutional-banking/)
 - **BNP Paribas CIB**: [intern all genders in debt markets loan capital markets](https://www.bnpparibas.de/en/jobs/intern-all-genders-in-debt-markets-loan-capital-markets/)
+- **BNP Paribas CIB**: [intern all genders relationship management team at bnp paribas securities services](https://www.bnpparibas.de/en/jobs/intern-all-genders-relationship-management-team-at-bnp-paribas-securities-services/)
 
 ## Alert history (newest first)
 
+- 2026-12-30 17:30 — **BNP Paribas CIB**: [intern all genders relationship management team at bnp paribas securities services](https://www.bnpparibas.de/en/jobs/intern-all-genders-relationship-management-team-at-bnp-paribas-securities-services/)
 - 2026-12-22 16:51 — **BNP Paribas CIB**: [intern all genders in debt markets loan capital markets](https://www.bnpparibas.de/en/jobs/intern-all-genders-in-debt-markets-loan-capital-markets/)
 - 2026-12-15 05:07 — **BNP Paribas CIB**: [praktikum all genders im bereich real estate capital markets bei bnp paribas corporate institutional banking](https://www.bnpparibas.de/en/jobs/praktikum-all-genders-im-bereich-real-estate-capital-markets-bei-bnp-paribas-corporate-institutional-banking/)
 - 2026-12-15 05:07 — **Riverside Company**: [2027 Private Equity Intern (July), Riverside Europe](https://job-boards.greenhouse.io/theriversidecompany/jobs/8985746002)
@@ -82,6 +85,5 @@ _Last check: 2026-12-30 09:36 CET_
 - 2026-11-04 18:58 — **ING Wholesale Banking**: [praktikant client services wholesale banking w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-client-services-wholesale-banking-w-m-d/3121/46616433024)
 - 2026-11-03 23:37 — **Mizuho | Greenhill**: [Mizuho | Greenhill – Intern – Frankfurt (Q3 / Q4 2027)](https://mizuho.wd1.myworkdayjobs.com/en-US/mizuhoamericas/job/Germany---Frankfurt/Mizuho---Greenhill---Intern---Frankfurt--Q3---Q4-2027-_R7524)
 - 2026-11-02 21:19 — **BNP Paribas CIB**: [intern private equity all genders](https://www.bnpparibas.de/en/jobs/intern-private-equity-all-genders/)
-- 2026-11-02 00:05 — **Baird**: [2027 Global Investment Banking – M&A Internship (April - July ), Frankfurt](https://baird.wd1.myworkdayjobs.com/en-US/Careers/job/GER-Frankfurt/Global-Investment-Banking---M-A-Internship--April---July----Frankfurt_R2026999)
 
 _Checks run at ~07:00 and ~19:00. Edit config.json to add firms or locations._
