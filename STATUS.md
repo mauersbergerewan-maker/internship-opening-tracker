@@ -1,32 +1,31 @@
 # Internship tracker — live status
 
-_Last check: 2027-01-01 13:46 CET_
+_Last check: 2027-01-01 21:35 CET_
 
 | Firm | Open matching postings |
 |---|---|
 | Baird | — |
 | Harris Williams | — |
-| Houlihan Lokey | **1 open** |
-| Rothschild & Co | ⚠️ source error (4 in a row) |
+| Houlihan Lokey | — |
+| Rothschild & Co | ⚠️ source error (5 in a row) |
 | Jefferies | **2 open** |
 | Macquarie | — |
 | Societe Generale CIB | — |
 | Victoria Partners | 👁 watching page for changes |
 | Stifel | **1 open** |
-| Alantra | ⚠️ source error (15 in a row) |
-| Mizuho \| Greenhill | ⚠️ source error (7 in a row) |
+| Alantra | ⚠️ source error (16 in a row) |
+| Mizuho \| Greenhill | ⚠️ source error (8 in a row) |
 | Riverside Company | **1 open** |
-| PJT Partners | ⚠️ source error (47 in a row) |
-| MCF Corporate Finance | ⚠️ source error (311 in a row) |
-| Evercore | **1 open** |
-| Santander CIB | ⚠️ source error (95 in a row) |
+| PJT Partners | ⚠️ source error (48 in a row) |
+| MCF Corporate Finance | ⚠️ source error (312 in a row) |
+| Evercore | — |
+| Santander CIB | ⚠️ source error (96 in a row) |
 | ING Wholesale Banking | **10 open** |
 | RBC Capital Markets | — |
 | BNP Paribas CIB | **7 open** |
 
 ## Currently open internships
 
-- **Houlihan Lokey**: [3 Month Internship -  Financial Restructuring (Q2 2027)](https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Frankfurt-Germany/XMLNAME-3-Month-Internship----Financial-Restructuring--Q2-Q3--2026-_R2889) — Frankfurt, Germany
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt ma and strategic advisory autumn internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-ma-and-strategic-advisory-autumn-internship-2027/)
 - **Rothschild & Co**: [germany frankfurt global financing solutions and restructuring liability management spring internship 2027](https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/germany-frankfurt-global-financing-solutions-and-restructuring-liability-management-spring-internship-2027/)
@@ -35,7 +34,6 @@ _Last check: 2027-01-01 13:46 CET_
 - **Jefferies**: [2027 Investment Banking Internship Frankfurt Equity Capital Markets July October Start Dates](https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1833-2027-Investment-Banking-Internship-Frankfurt-Equity-Capital-Markets-July-October-Start-Dates/en-GB)
 - **Stifel**: [Investment Banking Internship - Q1/Q2 2027 (m/f/x) - Global Technology Group (GTG) - Munich](https://jobs.50skills.com/stifel/44053) — We are currently seeking investment banking interns to
 - **Riverside Company**: [2027 Private Equity Intern (July), Riverside Europe](https://job-boards.greenhouse.io/theriversidecompany/jobs/8985746002) — Brussels, Belgium
-- **Evercore**: [Q1 2028 Internship Programme Frankfurt](https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3546-Q1-2028-Internship-Programme-Frankfurt/en-GB)
 - **ING Wholesale Banking**: [werkstudent source to contract in procurement and payments w m d](https://careers.ing.com/en/job/frankfurt-am-main/werkstudent-source-to-contract-in-procurement-and-payments-w-m-d/3121/48227031168) — Frankfurt Am Main
 - **ING Wholesale Banking**: [praktikant transaction service sales wholesale banking w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-transaction-service-sales-wholesale-banking-w-m-d/3121/43201372352) — Frankfurt Am Main
 - **ING Wholesale Banking**: [praktikant strategy transformation office w m d](https://careers.ing.com/en/job/frankfurt-am-main/praktikant-strategy-transformation-office-w-m-d/3121/47462488640) — Frankfurt Am Main
